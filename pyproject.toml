@@ -1,0 +1,22 @@
+[project]
+name = "transcriber"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "CIOI",email = "rhkr9693@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "openai (>=2.5.0,<3.0.0)",
+    "dotenv (>=0.9.9,<0.10.0)",
+    "pydub (>=0.25.1,<0.26.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.requires-plugins]
+poetry-plugin-export = ">=1.8"
